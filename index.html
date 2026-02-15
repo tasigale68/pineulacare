@@ -1,0 +1,1449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pineula Care Services — NDIS Support Brisbane</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&family=Nunito:wght@400;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --pink:#E91E8C;
+  --pink-dark:#C2176F;
+  --pink-light:#F472B6;
+  --pink-pale:#FDF2F8;
+  --magenta:#D6006E;
+  --gold:#FFD700;
+  --teal:#0EA5A0;
+  --teal-dark:#0D8A86;
+  --white:#FFFFFF;
+  --offwhite:#FFF8FB;
+  --dark:#1A1A2E;
+  --gray:#6B7280;
+  --gray-light:#F3F4F6;
+  --success:#10B981;
+  --radius:16px;
+  --shadow:0 8px 32px rgba(233,30,140,0.15);
+  --shadow-lg:0 16px 48px rgba(233,30,140,0.2);
+}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:'Nunito',sans-serif;color:var(--dark);background:var(--offwhite);overflow-x:hidden;line-height:1.7}
+h1,h2,h3,h4{font-family:'Playfair Display',serif;line-height:1.2}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+
+/* ===== NAV ===== */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  background:linear-gradient(135deg,var(--pink),var(--magenta));
+  padding:0 24px;
+  box-shadow:0 4px 20px rgba(233,30,140,0.3);
+}
+.nav-inner{
+  max-width:1200px;margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;
+  height:72px;
+}
+.logo{
+  display:flex;align-items:center;gap:10px;
+  font-family:'Playfair Display',serif;
+  font-size:1.5rem;font-weight:800;color:var(--white);
+}
+.logo-icon{
+  width:44px;height:44px;
+  background:var(--white);border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.6rem;
+}
+.nav-links{display:flex;gap:8px;align-items:center}
+.nav-links a{
+  color:rgba(255,255,255,0.9);font-weight:700;font-size:0.85rem;
+  padding:8px 14px;border-radius:8px;transition:all 0.3s;
+  letter-spacing:0.3px;
+}
+.nav-links a:hover{background:rgba(255,255,255,0.2);color:var(--white)}
+.nav-links .btn-nav{
+  background:var(--gold);color:var(--dark);
+  font-weight:800;padding:10px 20px;border-radius:30px;
+  box-shadow:0 4px 12px rgba(255,215,0,0.4);
+}
+.nav-links .btn-nav:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(255,215,0,0.5)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px}
+.hamburger span{width:26px;height:3px;background:var(--white);border-radius:3px;transition:0.3s}
+.mobile-menu{
+  display:none;position:fixed;top:72px;left:0;right:0;
+  background:linear-gradient(180deg,var(--magenta),var(--pink-dark));
+  padding:20px 24px;flex-direction:column;gap:4px;
+  box-shadow:0 8px 32px rgba(0,0,0,0.2);
+}
+.mobile-menu a{
+  color:var(--white);font-weight:700;padding:14px 16px;
+  border-radius:10px;font-size:1rem;
+}
+.mobile-menu a:hover{background:rgba(255,255,255,0.15)}
+.mobile-menu.active{display:flex}
+
+/* ===== HERO ===== */
+.hero{
+  margin-top:72px;
+  position:relative;
+  background:linear-gradient(135deg,#FF6B9D 0%,var(--pink) 30%,var(--magenta) 60%,#9B1B7A 100%);
+  padding:100px 24px 80px;
+  overflow:hidden;
+  min-height:85vh;
+  display:flex;align-items:center;
+}
+.hero::before{
+  content:'';position:absolute;top:0;left:0;right:0;bottom:0;
+  background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+.hero-decor1{
+  position:absolute;top:-60px;right:-60px;width:300px;height:300px;
+  border-radius:50%;background:rgba(255,215,0,0.15);
+  filter:blur(40px);
+}
+.hero-decor2{
+  position:absolute;bottom:-40px;left:-80px;width:400px;height:400px;
+  border-radius:50%;background:rgba(255,255,255,0.08);
+  filter:blur(60px);
+}
+.hero-decor3{
+  position:absolute;top:40%;right:5%;width:200px;height:200px;
+  border:3px solid rgba(255,255,255,0.1);border-radius:50%;
+  animation:pulse-ring 4s ease-in-out infinite;
+}
+@keyframes pulse-ring{0%,100%{transform:scale(1);opacity:0.3}50%{transform:scale(1.15);opacity:0.6}}
+.hero-content{
+  position:relative;z-index:2;max-width:1200px;margin:0 auto;
+  display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;
+}
+.hero-text h1{
+  font-size:3.5rem;color:var(--white);margin-bottom:16px;
+  text-shadow:0 4px 20px rgba(0,0,0,0.2);
+}
+.hero-text h1 .script{
+  font-family:'Pacifico',cursive;font-size:3.8rem;
+  color:var(--gold);display:block;margin-bottom:8px;
+  text-shadow:0 4px 16px rgba(255,215,0,0.3);
+}
+.hero-text p{
+  font-size:1.2rem;color:rgba(255,255,255,0.92);
+  margin-bottom:32px;max-width:480px;line-height:1.8;
+}
+.hero-btns{display:flex;gap:16px;flex-wrap:wrap}
+.btn-primary{
+  background:var(--gold);color:var(--dark);
+  padding:16px 36px;border-radius:50px;font-weight:800;
+  font-size:1rem;border:none;cursor:pointer;
+  box-shadow:0 6px 24px rgba(255,215,0,0.4);
+  transition:all 0.3s;display:inline-flex;align-items:center;gap:8px;
+}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 10px 36px rgba(255,215,0,0.5)}
+.btn-secondary{
+  background:transparent;color:var(--white);
+  padding:16px 36px;border-radius:50px;font-weight:800;
+  font-size:1rem;border:2.5px solid rgba(255,255,255,0.6);
+  cursor:pointer;transition:all 0.3s;
+}
+.btn-secondary:hover{background:rgba(255,255,255,0.15);border-color:var(--white)}
+.hero-cards{display:flex;flex-direction:column;gap:16px}
+.hero-card{
+  background:rgba(255,255,255,0.15);backdrop-filter:blur(20px);
+  border:1px solid rgba(255,255,255,0.25);
+  border-radius:20px;padding:24px 28px;
+  display:flex;align-items:center;gap:16px;
+  transition:all 0.3s;cursor:default;
+}
+.hero-card:hover{background:rgba(255,255,255,0.22);transform:translateX(8px)}
+.hero-card-icon{
+  width:56px;height:56px;border-radius:16px;
+  background:rgba(255,255,255,0.2);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.6rem;flex-shrink:0;
+}
+.hero-card h4{color:var(--white);font-size:1rem;font-family:'Nunito',sans-serif;font-weight:800}
+.hero-card p{color:rgba(255,255,255,0.8);font-size:0.85rem;margin-top:2px}
+
+/* ===== CATEGORY STRIP ===== */
+.cat-strip{
+  background:linear-gradient(135deg,var(--pink),var(--magenta));
+  padding:0;margin-top:-2px;
+}
+.cat-strip-inner{
+  max-width:1200px;margin:0 auto;padding:0 24px;
+  display:grid;grid-template-columns:repeat(4,1fr);
+}
+.cat-item{
+  padding:28px 20px;text-align:center;color:var(--white);
+  border-right:1px solid rgba(255,255,255,0.15);
+  transition:all 0.3s;cursor:pointer;
+}
+.cat-item:last-child{border-right:none}
+.cat-item:hover{background:rgba(255,255,255,0.1)}
+.cat-item .icon{font-size:2rem;margin-bottom:8px}
+.cat-item h4{font-size:0.95rem;font-family:'Nunito',sans-serif;font-weight:800;margin-bottom:4px}
+.cat-item p{font-size:0.75rem;opacity:0.8}
+
+/* ===== WHY US ===== */
+.why-us{padding:100px 24px;background:var(--offwhite)}
+.section-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--pink-pale);color:var(--pink);
+  padding:8px 20px;border-radius:50px;font-weight:800;
+  font-size:0.8rem;letter-spacing:1px;text-transform:uppercase;
+  margin-bottom:16px;
+}
+.section-title{
+  font-size:2.8rem;color:var(--dark);margin-bottom:16px;
+}
+.section-title .accent{color:var(--pink)}
+.section-sub{color:var(--gray);font-size:1.1rem;max-width:600px;margin-bottom:48px;line-height:1.8}
+.values-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.value-card{
+  background:var(--white);border-radius:var(--radius);
+  padding:32px 24px;text-align:center;
+  box-shadow:var(--shadow);
+  border:2px solid transparent;
+  transition:all 0.4s;position:relative;overflow:hidden;
+}
+.value-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:4px;
+  background:linear-gradient(90deg,var(--pink),var(--gold));
+  transform:scaleX(0);transition:transform 0.4s;transform-origin:left;
+}
+.value-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg);border-color:var(--pink-light)}
+.value-card:hover::before{transform:scaleX(1)}
+.value-icon{
+  width:64px;height:64px;border-radius:20px;margin:0 auto 16px;
+  background:linear-gradient(135deg,var(--pink-pale),#FCE7F3);
+  display:flex;align-items:center;justify-content:center;font-size:1.8rem;
+}
+.value-card h4{font-size:1.1rem;margin-bottom:8px;font-family:'Nunito',sans-serif;font-weight:800}
+.value-card p{color:var(--gray);font-size:0.9rem}
+
+/* ===== ABOUT ===== */
+.about{
+  padding:100px 24px;
+  background:linear-gradient(180deg,var(--white) 0%,var(--pink-pale) 100%);
+}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-visual{
+  position:relative;
+  background:linear-gradient(135deg,var(--pink),var(--magenta));
+  border-radius:24px;padding:48px;min-height:500px;
+  display:flex;flex-direction:column;justify-content:center;
+  overflow:hidden;
+}
+.about-visual::before{
+  content:'';position:absolute;top:-50px;right:-50px;
+  width:200px;height:200px;border-radius:50%;
+  background:rgba(255,215,0,0.2);filter:blur(40px);
+}
+.about-visual h2{
+  font-size:2.5rem;color:var(--white);margin-bottom:24px;
+  position:relative;z-index:1;
+}
+.about-visual h2 .script{
+  font-family:'Pacifico',cursive;color:var(--gold);display:block;font-size:2.2rem;
+}
+.about-visual p{
+  color:rgba(255,255,255,0.9);font-size:1.05rem;line-height:1.8;
+  position:relative;z-index:1;
+}
+.about-details{display:flex;flex-direction:column;gap:24px}
+.about-item{
+  background:var(--white);border-radius:var(--radius);
+  padding:28px;box-shadow:0 4px 16px rgba(0,0,0,0.06);
+  border-left:4px solid var(--pink);
+  transition:all 0.3s;
+}
+.about-item:hover{transform:translateX(8px);box-shadow:var(--shadow)}
+.about-item h4{font-size:1.1rem;margin-bottom:8px;color:var(--pink-dark);font-family:'Nunito',sans-serif;font-weight:800}
+.about-item p{color:var(--gray);font-size:0.92rem}
+
+/* ===== SERVICES ===== */
+.services{padding:100px 24px;background:var(--offwhite)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;margin-top:12px}
+.service-card{
+  background:var(--white);border-radius:20px;overflow:hidden;
+  box-shadow:var(--shadow);transition:all 0.4s;position:relative;
+}
+.service-card:hover{transform:translateY(-10px);box-shadow:var(--shadow-lg)}
+.service-header{
+  background:linear-gradient(135deg,var(--pink),var(--magenta));
+  padding:32px 28px 24px;position:relative;overflow:hidden;
+}
+.service-header::after{
+  content:'';position:absolute;bottom:-20px;left:0;right:0;
+  height:40px;background:var(--white);border-radius:20px 20px 0 0;
+}
+.service-header .s-icon{
+  width:60px;height:60px;border-radius:16px;
+  background:rgba(255,255,255,0.2);backdrop-filter:blur(10px);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.6rem;margin-bottom:16px;
+}
+.service-header h3{color:var(--white);font-size:1.3rem}
+.service-body{padding:20px 28px 32px}
+.service-body p{color:var(--gray);font-size:0.92rem;margin-bottom:16px}
+.service-list{list-style:none;display:flex;flex-direction:column;gap:8px}
+.service-list li{
+  display:flex;align-items:center;gap:10px;
+  font-size:0.88rem;color:var(--dark);font-weight:600;
+}
+.service-list li::before{
+  content:'✓';width:24px;height:24px;border-radius:50%;
+  background:var(--pink-pale);color:var(--pink);
+  display:flex;align-items:center;justify-content:center;
+  font-size:0.75rem;font-weight:800;flex-shrink:0;
+}
+.service-card .discover-btn{
+  display:inline-flex;align-items:center;gap:8px;
+  background:linear-gradient(135deg,var(--pink),var(--magenta));
+  color:var(--white);padding:12px 24px;border-radius:50px;
+  font-weight:700;font-size:0.85rem;margin-top:16px;
+  transition:all 0.3s;border:none;cursor:pointer;
+}
+.service-card .discover-btn:hover{transform:translateX(4px);box-shadow:0 4px 16px rgba(233,30,140,0.3)}
+
+/* ===== HOW WE SUPPORT ===== */
+.how-support{
+  padding:100px 24px;
+  background:linear-gradient(135deg,var(--pink) 0%,var(--magenta) 50%,#9B1B7A 100%);
+  position:relative;overflow:hidden;
+}
+.how-support::before{
+  content:'';position:absolute;top:0;left:0;right:0;bottom:0;
+  background:url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M20 20c0-5.5-4.5-10-10-10S0 14.5 0 20s4.5 10 10 10 10-4.5 10-10zm20 0c0-5.5-4.5-10-10-10s-10 4.5-10 10 4.5 10 10 10 10-4.5 10-10z'/%3E%3C/g%3E%3C/svg%3E");
+}
+.how-support .section-badge{background:rgba(255,255,255,0.15);color:var(--white)}
+.how-support .section-title{color:var(--white)}
+.how-support .section-title .accent{color:var(--gold)}
+.how-support .section-sub{color:rgba(255,255,255,0.85)}
+.approach-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:28px;position:relative;z-index:1;
+}
+.approach-card{
+  background:rgba(255,255,255,0.12);backdrop-filter:blur(20px);
+  border:1px solid rgba(255,255,255,0.2);
+  border-radius:20px;padding:36px 28px;
+  transition:all 0.4s;
+}
+.approach-card:hover{background:rgba(255,255,255,0.2);transform:translateY(-6px)}
+.approach-card .a-icon{
+  width:56px;height:56px;border-radius:16px;
+  background:rgba(255,215,0,0.2);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.5rem;margin-bottom:16px;
+}
+.approach-card h4{color:var(--white);font-size:1.15rem;margin-bottom:10px;font-family:'Nunito',sans-serif;font-weight:800}
+.approach-card p{color:rgba(255,255,255,0.85);font-size:0.92rem}
+.approach-card ul{list-style:none;margin-top:12px;display:flex;flex-direction:column;gap:6px}
+.approach-card ul li{color:rgba(255,255,255,0.85);font-size:0.88rem;padding-left:20px;position:relative}
+.approach-card ul li::before{content:'→';position:absolute;left:0;color:var(--gold);font-weight:800}
+
+/* ===== TEAM ===== */
+.team{padding:100px 24px;background:var(--offwhite)}
+.team-content{
+  display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;
+}
+.team-visual{
+  background:linear-gradient(135deg,var(--pink-pale),#FCE7F3);
+  border-radius:24px;padding:48px;text-align:center;
+  position:relative;overflow:hidden;
+}
+.team-visual::before{
+  content:'';position:absolute;top:-30px;right:-30px;
+  width:150px;height:150px;border-radius:50%;
+  background:linear-gradient(135deg,var(--pink-light),transparent);
+  opacity:0.5;
+}
+.team-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;position:relative;z-index:1}
+.team-member{
+  background:var(--white);border-radius:16px;padding:24px 16px;
+  text-align:center;box-shadow:0 4px 12px rgba(0,0,0,0.06);
+  transition:all 0.3s;
+}
+.team-member:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.team-avatar{
+  width:64px;height:64px;border-radius:50%;margin:0 auto 12px;
+  background:linear-gradient(135deg,var(--pink),var(--magenta));
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.5rem;color:var(--white);
+}
+.team-member h4{font-size:0.9rem;font-family:'Nunito',sans-serif;font-weight:800}
+.team-member p{font-size:0.78rem;color:var(--gray)}
+.team-info h3{font-size:2.2rem;margin-bottom:16px}
+.team-info h3 .accent{color:var(--pink)}
+.team-info>p{color:var(--gray);font-size:1.05rem;margin-bottom:24px;line-height:1.8}
+.team-features{display:flex;flex-direction:column;gap:12px}
+.team-feature{display:flex;align-items:center;gap:12px;font-weight:700;font-size:0.95rem}
+.team-feature .tf-icon{
+  width:40px;height:40px;border-radius:12px;
+  background:var(--pink-pale);color:var(--pink);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1rem;flex-shrink:0;
+}
+
+/* ===== TESTIMONIALS ===== */
+.testimonials{
+  padding:100px 24px;
+  background:linear-gradient(180deg,var(--pink-pale) 0%,var(--white) 100%);
+}
+.test-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+.test-card{
+  background:var(--white);border-radius:20px;padding:36px 28px;
+  box-shadow:var(--shadow);position:relative;
+  border:2px solid transparent;transition:all 0.4s;
+}
+.test-card:hover{border-color:var(--pink-light);transform:translateY(-6px)}
+.test-card .quote-mark{
+  font-size:4rem;color:var(--pink-light);line-height:1;
+  font-family:'Playfair Display',serif;position:absolute;top:16px;right:28px;opacity:0.3;
+}
+.test-card .stars{color:var(--gold);font-size:1rem;margin-bottom:12px;letter-spacing:2px}
+.test-card blockquote{font-size:1rem;color:var(--dark);font-style:italic;line-height:1.8;margin-bottom:20px}
+.test-card .author{display:flex;align-items:center;gap:12px}
+.test-card .author-avatar{
+  width:44px;height:44px;border-radius:50%;
+  background:linear-gradient(135deg,var(--pink),var(--magenta));
+  display:flex;align-items:center;justify-content:center;
+  color:var(--white);font-weight:800;font-size:0.9rem;
+}
+.test-card .author-info h5{font-size:0.9rem;font-weight:800}
+.test-card .author-info p{font-size:0.8rem;color:var(--gray)}
+
+/* ===== LOCATIONS ===== */
+.locations{padding:100px 24px;background:var(--offwhite)}
+.loc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.loc-card{
+  background:var(--white);border-radius:var(--radius);padding:28px 24px;
+  text-align:center;box-shadow:0 4px 12px rgba(0,0,0,0.06);
+  border:2px solid transparent;transition:all 0.3s;cursor:pointer;
+}
+.loc-card:hover{border-color:var(--pink);transform:translateY(-6px);box-shadow:var(--shadow)}
+.loc-card .loc-icon{font-size:2rem;margin-bottom:10px}
+.loc-card h4{font-size:1rem;font-family:'Nunito',sans-serif;font-weight:800;margin-bottom:4px}
+.loc-card p{font-size:0.82rem;color:var(--gray)}
+
+/* ===== NDIS RESOURCES ===== */
+.resources{
+  padding:100px 24px;
+  background:linear-gradient(180deg,var(--white),var(--pink-pale));
+}
+.res-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+.res-card{
+  background:var(--white);border-radius:20px;padding:0;overflow:hidden;
+  box-shadow:var(--shadow);transition:all 0.4s;
+}
+.res-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg)}
+.res-top{
+  height:8px;
+  background:linear-gradient(90deg,var(--pink),var(--gold),var(--teal));
+}
+.res-body{padding:32px 28px}
+.res-body .r-icon{
+  width:52px;height:52px;border-radius:14px;
+  background:var(--pink-pale);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.5rem;margin-bottom:16px;
+}
+.res-body h4{font-size:1.15rem;margin-bottom:10px;font-family:'Nunito',sans-serif;font-weight:800}
+.res-body p{color:var(--gray);font-size:0.92rem;margin-bottom:16px}
+.res-body a{
+  color:var(--pink);font-weight:800;font-size:0.88rem;
+  display:inline-flex;align-items:center;gap:6px;
+}
+.res-body a:hover{color:var(--pink-dark)}
+
+/* ===== FAQ ===== */
+.faq{padding:100px 24px;background:var(--offwhite)}
+.faq-list{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.faq-item{
+  background:var(--white);border-radius:var(--radius);
+  box-shadow:0 2px 8px rgba(0,0,0,0.04);
+  overflow:hidden;border:2px solid transparent;
+  transition:border-color 0.3s;
+}
+.faq-item.active{border-color:var(--pink-light)}
+.faq-q{
+  padding:22px 28px;display:flex;justify-content:space-between;align-items:center;
+  cursor:pointer;font-weight:800;font-size:1rem;color:var(--dark);
+  transition:color 0.3s;
+}
+.faq-q:hover{color:var(--pink)}
+.faq-q .arrow{
+  width:32px;height:32px;border-radius:50%;
+  background:var(--pink-pale);color:var(--pink);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.2rem;transition:transform 0.3s;flex-shrink:0;
+}
+.faq-item.active .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height 0.4s ease;
+}
+.faq-a-inner{padding:0 28px 22px;color:var(--gray);font-size:0.95rem;line-height:1.8}
+
+/* ===== CAREERS ===== */
+.careers{
+  padding:100px 24px;
+  background:linear-gradient(135deg,var(--pink),var(--magenta));
+  position:relative;overflow:hidden;
+}
+.careers::before{
+  content:'';position:absolute;bottom:-100px;right:-100px;
+  width:400px;height:400px;border-radius:50%;
+  background:rgba(255,215,0,0.1);filter:blur(60px);
+}
+.careers-inner{
+  max-width:800px;margin:0 auto;text-align:center;
+  position:relative;z-index:1;
+}
+.careers-inner .section-badge{background:rgba(255,255,255,0.15);color:var(--white)}
+.careers-inner h2{color:var(--white);font-size:2.5rem;margin-bottom:16px}
+.careers-inner h2 .accent{color:var(--gold)}
+.careers-inner>p{color:rgba(255,255,255,0.9);font-size:1.1rem;margin-bottom:40px}
+.perks-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-bottom:36px}
+.perk{
+  background:rgba(255,255,255,0.12);backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,0.2);
+  border-radius:14px;padding:20px;text-align:center;
+  color:var(--white);font-weight:700;font-size:0.92rem;
+  transition:all 0.3s;
+}
+.perk:hover{background:rgba(255,255,255,0.2)}
+.perk .p-icon{font-size:1.5rem;margin-bottom:8px}
+
+/* ===== CONTACT ===== */
+.contact{padding:100px 24px;background:var(--offwhite)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.contact-info h3{font-size:2rem;margin-bottom:20px}
+.contact-info h3 .accent{color:var(--pink)}
+.contact-info>p{color:var(--gray);font-size:1rem;margin-bottom:32px;line-height:1.8}
+.contact-detail{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+.contact-detail .cd-icon{
+  width:48px;height:48px;border-radius:14px;
+  background:var(--pink-pale);color:var(--pink);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.2rem;flex-shrink:0;
+}
+.contact-detail h4{font-size:0.9rem;font-weight:800}
+.contact-detail p{color:var(--gray);font-size:0.88rem}
+.contact-form{
+  background:var(--white);border-radius:20px;padding:40px;
+  box-shadow:var(--shadow);
+}
+.contact-form h3{font-size:1.5rem;margin-bottom:24px;text-align:center}
+.form-group{margin-bottom:16px}
+.form-group label{display:block;font-weight:700;font-size:0.85rem;margin-bottom:6px;color:var(--dark)}
+.form-group input,.form-group textarea,.form-group select{
+  width:100%;padding:14px 18px;border-radius:12px;
+  border:2px solid #E5E7EB;font-family:'Nunito',sans-serif;
+  font-size:0.95rem;transition:border-color 0.3s;
+  background:var(--gray-light);
+}
+.form-group input:focus,.form-group textarea:focus{
+  outline:none;border-color:var(--pink);background:var(--white);
+}
+.form-group textarea{resize:vertical;min-height:100px}
+.form-submit{
+  width:100%;padding:16px;border:none;border-radius:50px;
+  background:linear-gradient(135deg,var(--pink),var(--magenta));
+  color:var(--white);font-weight:800;font-size:1rem;
+  cursor:pointer;transition:all 0.3s;
+  box-shadow:0 6px 24px rgba(233,30,140,0.3);
+}
+.form-submit:hover{transform:translateY(-2px);box-shadow:0 8px 32px rgba(233,30,140,0.4)}
+
+/* ===== REFERRAL CTA ===== */
+.referral{
+  padding:80px 24px;
+  background:linear-gradient(180deg,var(--pink-pale),var(--white));
+}
+.referral-inner{
+  max-width:900px;margin:0 auto;
+  background:var(--white);border-radius:24px;
+  padding:56px 48px;box-shadow:var(--shadow-lg);
+  text-align:center;position:relative;overflow:hidden;
+}
+.referral-inner::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:6px;
+  background:linear-gradient(90deg,var(--pink),var(--gold),var(--teal),var(--pink));
+  background-size:300% 100%;animation:shimmer 4s linear infinite;
+}
+@keyframes shimmer{0%{background-position:0% 0}100%{background-position:300% 0}}
+.referral-inner h2{font-size:2.2rem;margin-bottom:16px}
+.referral-inner h2 .accent{color:var(--pink)}
+.referral-inner>p{color:var(--gray);font-size:1.05rem;margin-bottom:32px;max-width:600px;margin-left:auto;margin-right:auto}
+.referral-steps{display:flex;justify-content:center;gap:32px;margin-bottom:36px;flex-wrap:wrap}
+.ref-step{display:flex;align-items:center;gap:12px}
+.ref-step .step-num{
+  width:40px;height:40px;border-radius:50%;
+  background:linear-gradient(135deg,var(--pink),var(--magenta));
+  color:var(--white);display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:0.9rem;flex-shrink:0;
+}
+.ref-step p{font-weight:700;font-size:0.9rem;text-align:left}
+
+/* ===== NEWSLETTER ===== */
+.newsletter{
+  padding:80px 24px;
+  background:linear-gradient(135deg,var(--pink),var(--magenta));
+  text-align:center;
+}
+.newsletter h2{color:var(--white);font-size:2.2rem;margin-bottom:8px}
+.newsletter p{color:rgba(255,255,255,0.9);margin-bottom:28px;font-size:1rem}
+.newsletter-form{
+  display:flex;max-width:480px;margin:0 auto;gap:0;
+}
+.newsletter-form input{
+  flex:1;padding:16px 24px;border-radius:50px 0 0 50px;
+  border:none;font-family:'Nunito',sans-serif;font-size:1rem;
+}
+.newsletter-form input:focus{outline:none}
+.newsletter-form button{
+  padding:16px 32px;border-radius:0 50px 50px 0;
+  background:var(--gold);color:var(--dark);font-weight:800;
+  border:none;cursor:pointer;font-size:0.95rem;
+  transition:all 0.3s;white-space:nowrap;
+}
+.newsletter-form button:hover{background:#FFE44D}
+.social-icons{display:flex;justify-content:center;gap:16px;margin-top:28px}
+.social-icons a{
+  width:44px;height:44px;border-radius:50%;
+  background:rgba(255,255,255,0.15);color:var(--white);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.2rem;transition:all 0.3s;
+}
+.social-icons a:hover{background:rgba(255,255,255,0.3);transform:translateY(-3px)}
+
+/* ===== FOOTER ===== */
+footer{
+  background:var(--dark);color:rgba(255,255,255,0.7);
+  padding:60px 24px 30px;
+}
+.footer-grid{
+  max-width:1200px;margin:0 auto;
+  display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;
+  padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,0.1);
+}
+.footer-brand .logo{margin-bottom:16px}
+.footer-brand p{font-size:0.9rem;line-height:1.7;max-width:280px}
+.footer-col h4{color:var(--white);font-size:0.95rem;margin-bottom:16px;font-family:'Nunito',sans-serif;font-weight:800}
+.footer-col a{display:block;font-size:0.88rem;padding:4px 0;transition:color 0.3s}
+.footer-col a:hover{color:var(--pink-light)}
+.footer-bottom{
+  max-width:1200px;margin:0 auto;
+  padding-top:24px;
+  display:flex;justify-content:space-between;align-items:center;
+  font-size:0.82rem;
+}
+.footer-bottom a{color:var(--pink-light);transition:color 0.3s}
+.footer-bottom a:hover{color:var(--white)}
+
+/* ===== ANIMATIONS ===== */
+.fade-up{opacity:0;transform:translateY(30px);transition:all 0.7s ease}
+.fade-up.visible{opacity:1;transform:translateY(0)}
+.fade-up.d1{transition-delay:0.1s}
+.fade-up.d2{transition-delay:0.2s}
+.fade-up.d3{transition-delay:0.3s}
+.fade-up.d4{transition-delay:0.4s}
+.fade-up.d5{transition-delay:0.5s}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1024px){
+  .hero-content{grid-template-columns:1fr;text-align:center}
+  .hero-text p{margin:0 auto 32px}
+  .hero-btns{justify-content:center}
+  .hero-cards{flex-direction:row;flex-wrap:wrap;justify-content:center}
+  .hero-card{flex:1;min-width:220px;max-width:300px}
+  .about-grid,.team-content,.contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .hero{padding:80px 24px 60px;min-height:auto}
+  .hero-text h1{font-size:2.4rem}
+  .hero-text h1 .script{font-size:2.6rem}
+  .cat-strip-inner{grid-template-columns:repeat(2,1fr)}
+  .cat-item{border-bottom:1px solid rgba(255,255,255,0.15)}
+  .section-title{font-size:2.2rem}
+  .services-grid{grid-template-columns:1fr}
+  .approach-grid{grid-template-columns:1fr}
+  .perks-grid{grid-template-columns:1fr}
+  .referral-steps{flex-direction:column;align-items:center}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;gap:12px;text-align:center}
+  .hero-cards{flex-direction:column}
+  .hero-card{max-width:100%}
+}
+@media(max-width:480px){
+  .hero-text h1{font-size:1.9rem}
+  .hero-text h1 .script{font-size:2rem}
+  .hero-btns{flex-direction:column;align-items:stretch}
+  .btn-primary,.btn-secondary{text-align:center;justify-content:center}
+  .cat-strip-inner{grid-template-columns:1fr}
+  .newsletter-form{flex-direction:column;border-radius:16px;overflow:hidden}
+  .newsletter-form input{border-radius:12px;margin-bottom:8px}
+  .newsletter-form button{border-radius:12px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      <div class="logo-icon">🌺</div>
+      PINEULA
+    </a>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#team">Team</a>
+      <a href="#resources">Resources</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="btn-nav">Get Support</a>
+    </div>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home" onclick="toggleMenu()">Home</a>
+    <a href="#about" onclick="toggleMenu()">About</a>
+    <a href="#services" onclick="toggleMenu()">Services</a>
+    <a href="#team" onclick="toggleMenu()">Team</a>
+    <a href="#resources" onclick="toggleMenu()">Resources</a>
+    <a href="#careers" onclick="toggleMenu()">Careers</a>
+    <a href="#contact" onclick="toggleMenu()">Contact</a>
+    <a href="#contact" onclick="toggleMenu()" style="background:var(--gold);color:var(--dark);font-weight:800;text-align:center;border-radius:50px;margin-top:8px">Get Support Today</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-decor1"></div>
+  <div class="hero-decor2"></div>
+  <div class="hero-decor3"></div>
+  <div class="hero-content">
+    <div class="hero-text">
+      <h1>
+        <span class="script">Empowering</span>
+        Your Independence
+      </h1>
+      <p>Compassionate, person-centred NDIS support in Brisbane. Pineula Care Services helps you live the life you choose — with dignity, respect, and joy.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">Get Support Today →</a>
+        <a href="#services" class="btn-secondary">Our Services</a>
+      </div>
+    </div>
+    <div class="hero-cards">
+      <div class="hero-card">
+        <div class="hero-card-icon">🏠</div>
+        <div>
+          <h4>Supported Independent Living</h4>
+          <p>Live with confidence & independence</p>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-icon">🤝</div>
+        <div>
+          <h4>Personal Activities Support</h4>
+          <p>Dignified one-on-one care</p>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-icon">🌏</div>
+        <div>
+          <h4>Community Access</h4>
+          <p>Connect, engage & participate</p>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-icon">🌱</div>
+        <div>
+          <h4>Capacity Building</h4>
+          <p>Grow your skills & confidence</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORY STRIP -->
+<div class="cat-strip">
+  <div class="cat-strip-inner">
+    <div class="cat-item">
+      <div class="icon">🏠</div>
+      <h4>Independent Living</h4>
+      <p>SIL & Daily Support</p>
+    </div>
+    <div class="cat-item">
+      <div class="icon">💜</div>
+      <h4>Personal Care</h4>
+      <p>Dignified Assistance</p>
+    </div>
+    <div class="cat-item">
+      <div class="icon">🌍</div>
+      <h4>Community Access</h4>
+      <p>Social Participation</p>
+    </div>
+    <div class="cat-item">
+      <div class="icon">📈</div>
+      <h4>Capacity Building</h4>
+      <p>Skills & Growth</p>
+    </div>
+  </div>
+</div>
+
+<!-- WHY US -->
+<section class="why-us" id="why">
+  <div class="container">
+    <div class="section-badge fade-up">♦ Why Pineula</div>
+    <h2 class="section-title fade-up">Why <span class="accent">Pineula Care</span> Services?</h2>
+    <p class="section-sub fade-up">We are a Brisbane-based NDIS provider dedicated to delivering tailored, respectful, and strengths-based support that helps you live the life you choose.</p>
+    <div class="values-grid">
+      <div class="value-card fade-up d1">
+        <div class="value-icon">🙏</div>
+        <h4>Respect & Dignity</h4>
+        <p>Every person is treated with the utmost respect and their dignity upheld in all interactions.</p>
+      </div>
+      <div class="value-card fade-up d2">
+        <div class="value-icon">✊</div>
+        <h4>Choice & Independence</h4>
+        <p>Your choices drive your support plan. We empower you to make decisions about your own life.</p>
+      </div>
+      <div class="value-card fade-up d3">
+        <div class="value-icon">🛡️</div>
+        <h4>Safety & Wellbeing</h4>
+        <p>Your safety is paramount. We maintain the highest standards of care and safeguarding.</p>
+      </div>
+      <div class="value-card fade-up d4">
+        <div class="value-icon">🤗</div>
+        <h4>Community Inclusion</h4>
+        <p>Helping you connect with community, pursue hobbies, and feel a sense of belonging.</p>
+      </div>
+      <div class="value-card fade-up d5">
+        <div class="value-icon">🌺</div>
+        <h4>Cultural Sensitivity</h4>
+        <p>We honour diverse backgrounds and deliver culturally respectful, inclusive support.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual fade-up">
+        <h2><span class="script">Our Mission</span> & Story</h2>
+        <p>Pineula Care Services was born from a passion for meaningful care and a deep belief that every person deserves to be supported to achieve their goals with dignity and joy. We enhance quality of life and personal choice by providing caring, dependable, and flexible NDIS support services.</p>
+      </div>
+      <div class="about-details">
+        <div class="about-item fade-up d1">
+          <h4>Participant-Led Planning</h4>
+          <p>Every support plan is co-designed with you — your aspirations, preferences, and goals come first.</p>
+        </div>
+        <div class="about-item fade-up d2">
+          <h4>Transparent Communication</h4>
+          <p>Open, honest dialogue with participants, families, and support coordinators at every step.</p>
+        </div>
+        <div class="about-item fade-up d3">
+          <h4>Highly Trained Staff</h4>
+          <p>Our compassionate team brings professional expertise and genuine care to every interaction.</p>
+        </div>
+        <div class="about-item fade-up d4">
+          <h4>Culturally Respectful Practice</h4>
+          <p>We celebrate diversity and deliver services that honour your cultural background and identity.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="container">
+    <div style="text-align:center">
+      <div class="section-badge fade-up">♦ Our Services</div>
+      <h2 class="section-title fade-up" style="margin-left:auto;margin-right:auto">Our <span class="accent">NDIS Support</span> Services</h2>
+      <p class="section-sub fade-up" style="margin-left:auto;margin-right:auto;text-align:center">Comprehensive, person-centred NDIS supports designed to empower your independence.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card fade-up d1">
+        <div class="service-header">
+          <div class="s-icon">🏠</div>
+          <h3>Supported Independent Living (SIL)</h3>
+        </div>
+        <div class="service-body">
+          <p>Supporting participants to live with confidence, develop life skills, and participate fully in daily routines.</p>
+          <ul class="service-list">
+            <li>Daily living skills (bathing, dressing, meals)</li>
+            <li>Household tasks and routines</li>
+            <li>Skill-building & independence coaching</li>
+            <li>Community engagement & social participation</li>
+          </ul>
+          <button class="discover-btn">Learn More →</button>
+        </div>
+      </div>
+      <div class="service-card fade-up d2">
+        <div class="service-header" style="background:linear-gradient(135deg,#D6006E,#9B1B7A)">
+          <div class="s-icon">💜</div>
+          <h3>Assist Personal Activities</h3>
+        </div>
+        <div class="service-body">
+          <p>One-on-one care tailored to your needs while upholding dignity, choice, and comfort.</p>
+          <ul class="service-list">
+            <li>Personal hygiene & grooming</li>
+            <li>Mobility support</li>
+            <li>Continence care</li>
+            <li>Meal preparation & nutrition support</li>
+            <li>Assistance with daily routines</li>
+          </ul>
+          <button class="discover-btn">Learn More →</button>
+        </div>
+      </div>
+      <div class="service-card fade-up d3">
+        <div class="service-header" style="background:linear-gradient(135deg,var(--teal),var(--teal-dark))">
+          <div class="s-icon">🌍</div>
+          <h3>Community Access & Participation</h3>
+        </div>
+        <div class="service-body">
+          <p>Helping you connect with your community, pursue hobbies, attend events, and reach personal goals.</p>
+          <ul class="service-list">
+            <li>Social outings & events</li>
+            <li>Recreational activities</li>
+            <li>Transport assistance</li>
+            <li>Goal-focused community engagement</li>
+          </ul>
+          <button class="discover-btn">Learn More →</button>
+        </div>
+      </div>
+      <div class="service-card fade-up d4">
+        <div class="service-header" style="background:linear-gradient(135deg,#FF6B9D,var(--pink))">
+          <div class="s-icon">🌱</div>
+          <h3>Capacity Building</h3>
+        </div>
+        <div class="service-body">
+          <p>Support to grow your skills and confidence in everyday life and community settings.</p>
+          <ul class="service-list">
+            <li>Communication and daily tasks</li>
+            <li>Social and life skills training</li>
+            <li>Confidence in community settings</li>
+            <li>Personal goal achievement</li>
+          </ul>
+          <button class="discover-btn">Learn More →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW WE SUPPORT -->
+<section class="how-support">
+  <div class="container">
+    <div style="text-align:center">
+      <div class="section-badge fade-up">♦ Our Approach</div>
+      <h2 class="section-title fade-up">How We <span class="accent">Support</span> You</h2>
+      <p class="section-sub fade-up" style="margin:0 auto 48px">Every support plan is created with you — your aspirations, preferences, and goals come first.</p>
+    </div>
+    <div class="approach-grid">
+      <div class="approach-card fade-up d1">
+        <div class="a-icon">🎯</div>
+        <h4>Person-Centred Approach</h4>
+        <p>Your aspirations, preferences, and goals drive every aspect of your support plan. We listen first, then act.</p>
+      </div>
+      <div class="approach-card fade-up d2">
+        <div class="a-icon">🤝</div>
+        <h4>Collaborative Care</h4>
+        <p>We work closely with everyone in your support network:</p>
+        <ul>
+          <li>Participants & families</li>
+          <li>Support coordinators</li>
+          <li>Allied health professionals</li>
+          <li>Carers & advocates</li>
+        </ul>
+      </div>
+      <div class="approach-card fade-up d3">
+        <div class="a-icon">📋</div>
+        <h4>Flexible & Responsive</h4>
+        <p>Support plans are reviewed and updated routinely. As your needs evolve, so does your care — always with your input.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="team" id="team">
+  <div class="container">
+    <div class="team-content">
+      <div class="team-visual fade-up">
+        <div class="team-grid">
+          <div class="team-member">
+            <div class="team-avatar">👩‍⚕️</div>
+            <h4>Support Worker</h4>
+            <p>Personal Care</p>
+          </div>
+          <div class="team-member">
+            <div class="team-avatar">👨‍💼</div>
+            <h4>Coordinator</h4>
+            <p>Plan Management</p>
+          </div>
+          <div class="team-member">
+            <div class="team-avatar">👩‍🏫</div>
+            <h4>Skills Coach</h4>
+            <p>Capacity Building</p>
+          </div>
+          <div class="team-member">
+            <div class="team-avatar">👨‍⚕️</div>
+            <h4>Team Leader</h4>
+            <p>Quality & Safety</p>
+          </div>
+        </div>
+      </div>
+      <div class="team-info fade-up">
+        <h3>Skilled & <span class="accent">Caring</span> Staff</h3>
+        <p>Our team brings both professional expertise and genuine compassion to every support interaction. Trusted, trained, and respectful — our staff are selected for their commitment to your wellbeing and goals.</p>
+        <div class="team-features">
+          <div class="team-feature">
+            <div class="tf-icon">✓</div>
+            <span>Qualified & experienced professionals</span>
+          </div>
+          <div class="team-feature">
+            <div class="tf-icon">✓</div>
+            <span>Ongoing professional development</span>
+          </div>
+          <div class="team-feature">
+            <div class="tf-icon">✓</div>
+            <span>Background-checked & NDIS screened</span>
+          </div>
+          <div class="team-feature">
+            <div class="tf-icon">✓</div>
+            <span>Culturally diverse & multilingual team</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="stories">
+  <div class="container">
+    <div style="text-align:center">
+      <div class="section-badge fade-up">♦ Stories</div>
+      <h2 class="section-title fade-up">Participant <span class="accent">Stories</span></h2>
+      <p class="section-sub fade-up" style="margin:0 auto 48px;text-align:center">Real stories from people we support — showing growth, achievement, and independence.</p>
+    </div>
+    <div class="test-grid">
+      <div class="test-card fade-up d1">
+        <div class="quote-mark">"</div>
+        <div class="stars">★★★★★</div>
+        <blockquote>"Pineula Care Services helped my daughter become more confident and independent. The team is incredibly supportive and respectful."</blockquote>
+        <div class="author">
+          <div class="author-avatar">FM</div>
+          <div class="author-info">
+            <h5>Family Member</h5>
+            <p>Brisbane, QLD</p>
+          </div>
+        </div>
+      </div>
+      <div class="test-card fade-up d2">
+        <div class="quote-mark">"</div>
+        <div class="stars">★★★★★</div>
+        <blockquote>"The community access program has transformed my social life. I've made real friends and gained confidence in community settings."</blockquote>
+        <div class="author">
+          <div class="author-avatar">JP</div>
+          <div class="author-info">
+            <h5>NDIS Participant</h5>
+            <p>North Brisbane</p>
+          </div>
+        </div>
+      </div>
+      <div class="test-card fade-up d3">
+        <div class="quote-mark">"</div>
+        <div class="stars">★★★★★</div>
+        <blockquote>"As a support coordinator, I consistently recommend Pineula for their reliability, transparency, and genuinely person-centred approach."</blockquote>
+        <div class="author">
+          <div class="author-avatar">SC</div>
+          <div class="author-info">
+            <h5>Support Coordinator</h5>
+            <p>South Brisbane</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATIONS -->
+<section class="locations" id="locations">
+  <div class="container">
+    <div style="text-align:center">
+      <div class="section-badge fade-up">♦ Coverage</div>
+      <h2 class="section-title fade-up">Locations We <span class="accent">Serve</span></h2>
+      <p class="section-sub fade-up" style="margin:0 auto 48px;text-align:center">Proudly supporting participants across Brisbane and surrounding suburbs.</p>
+    </div>
+    <div class="loc-grid">
+      <div class="loc-card fade-up d1">
+        <div class="loc-icon">📍</div>
+        <h4>North Brisbane</h4>
+        <p>Chermside, Aspley, Kedron & more</p>
+      </div>
+      <div class="loc-card fade-up d2">
+        <div class="loc-icon">📍</div>
+        <h4>South Brisbane</h4>
+        <p>Woolloongabba, Annerley, Sunnybank</p>
+      </div>
+      <div class="loc-card fade-up d3">
+        <div class="loc-icon">📍</div>
+        <h4>East Brisbane</h4>
+        <p>Wynnum, Manly, Carindale</p>
+      </div>
+      <div class="loc-card fade-up d4">
+        <div class="loc-icon">📍</div>
+        <h4>West Brisbane</h4>
+        <p>Indooroopilly, Toowong, Kenmore</p>
+      </div>
+      <div class="loc-card fade-up d5">
+        <div class="loc-icon">📍</div>
+        <h4>Greater Metro</h4>
+        <p>Logan, Ipswich, Redlands & beyond</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESOURCES -->
+<section class="resources" id="resources">
+  <div class="container">
+    <div style="text-align:center">
+      <div class="section-badge fade-up">♦ Resources</div>
+      <h2 class="section-title fade-up">NDIS <span class="accent">Resources</span></h2>
+      <p class="section-sub fade-up" style="margin:0 auto 48px;text-align:center">Helpful information to understand your NDIS supports and funding.</p>
+    </div>
+    <div class="res-grid">
+      <div class="res-card fade-up d1">
+        <div class="res-top"></div>
+        <div class="res-body">
+          <div class="r-icon">📖</div>
+          <h4>What is the NDIS?</h4>
+          <p>An easy-to-understand introduction to the National Disability Insurance Scheme and how funding works.</p>
+          <a href="#">Read More →</a>
+        </div>
+      </div>
+      <div class="res-card fade-up d2">
+        <div class="res-top"></div>
+        <div class="res-body">
+          <div class="r-icon">🏠</div>
+          <h4>SIL Explained</h4>
+          <p>Clear breakdown of Supported Independent Living supports and eligibility criteria.</p>
+          <a href="#">Read More →</a>
+        </div>
+      </div>
+      <div class="res-card fade-up d3">
+        <div class="res-top"></div>
+        <div class="res-body">
+          <div class="r-icon">🌱</div>
+          <h4>Personal Activities & Capacity Building</h4>
+          <p>What these supports cover and how Pineula Care Services implements them.</p>
+          <a href="#">Read More →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div style="text-align:center">
+      <div class="section-badge fade-up">♦ FAQ</div>
+      <h2 class="section-title fade-up">Frequently Asked <span class="accent">Questions</span></h2>
+      <p class="section-sub fade-up" style="margin:0 auto 48px;text-align:center">Common questions about our services and getting started.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item fade-up" onclick="toggleFaq(this)">
+        <div class="faq-q">
+          <span>How do I start with Pineula Care Services?</span>
+          <div class="arrow">▼</div>
+        </div>
+        <div class="faq-a">
+          <div class="faq-a-inner">You can contact us via phone, email, or our contact form. We'll discuss your needs, answer your questions, and guide you through the next steps to get started with personalised NDIS support.</div>
+        </div>
+      </div>
+      <div class="faq-item fade-up" onclick="toggleFaq(this)">
+        <div class="faq-q">
+          <span>Can I update my support plan?</span>
+          <div class="arrow">▼</div>
+        </div>
+        <div class="faq-a">
+          <div class="faq-a-inner">Absolutely! Support plans are reviewed and updated routinely with your preferences. As your goals and needs change, your plan evolves with you.</div>
+        </div>
+      </div>
+      <div class="faq-item fade-up" onclick="toggleFaq(this)">
+        <div class="faq-q">
+          <span>What areas do you service?</span>
+          <div class="arrow">▼</div>
+        </div>
+        <div class="faq-a">
+          <div class="faq-a-inner">We proudly support participants across Brisbane and surrounding suburbs, including North, South, East, and West Brisbane, as well as Greater Metro areas like Logan, Ipswich, and Redlands.</div>
+        </div>
+      </div>
+      <div class="faq-item fade-up" onclick="toggleFaq(this)">
+        <div class="faq-q">
+          <span>Do I need to be NDIS registered to use your services?</span>
+          <div class="arrow">▼</div>
+        </div>
+        <div class="faq-a">
+          <div class="faq-a-inner">You need to be an NDIS participant with an active plan. If you're plan-managed or self-managed, you can choose Pineula Care Services as your provider. Contact us to discuss your specific situation.</div>
+        </div>
+      </div>
+      <div class="faq-item fade-up" onclick="toggleFaq(this)">
+        <div class="faq-q">
+          <span>How do I make a referral?</span>
+          <div class="arrow">▼</div>
+        </div>
+        <div class="faq-a">
+          <div class="faq-a-inner">Referrals can be made by participants, family members, support coordinators, or health professionals. Simply contact us via phone, email, or submit a referral through our contact form and our intake team will be in touch.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAREERS -->
+<section class="careers" id="careers">
+  <div class="careers-inner">
+    <div class="section-badge fade-up">♦ Careers</div>
+    <h2 class="fade-up">Work <span class="accent">With Us</span></h2>
+    <p class="fade-up">Support workers who are passionate, trained, and dedicated to quality care are welcome to join our team.</p>
+    <div class="perks-grid fade-up">
+      <div class="perk">
+        <div class="p-icon">📚</div>
+        Professional Development & Training
+      </div>
+      <div class="perk">
+        <div class="p-icon">💛</div>
+        Supportive Workplace Culture
+      </div>
+      <div class="perk">
+        <div class="p-icon">⏰</div>
+        Flexible Shifts
+      </div>
+      <div class="perk">
+        <div class="p-icon">💰</div>
+        Competitive Pay
+      </div>
+    </div>
+    <a href="#contact" class="btn-primary fade-up">Apply Today →</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info fade-up">
+        <div class="section-badge">♦ Contact</div>
+        <h3>Get In <span class="accent">Touch</span></h3>
+        <p>Whether you're a participant, family member, support coordinator, or health professional — we're here to help.</p>
+        <div class="contact-detail">
+          <div class="cd-icon">📞</div>
+          <div>
+            <h4>Phone</h4>
+            <p>(07) XXXX XXXX</p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="cd-icon">📧</div>
+          <div>
+            <h4>Email</h4>
+            <p>info@pineulacare.com.au</p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="cd-icon">📍</div>
+          <div>
+            <h4>Office</h4>
+            <p>Brisbane, QLD, Australia</p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="cd-icon">⏱️</div>
+          <div>
+            <h4>Response Time</h4>
+            <p>We respond within 1 business day</p>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form fade-up">
+        <h3>Send Us a <span style="color:var(--pink)">Message</span></h3>
+        <form onsubmit="event.preventDefault();alert('Thank you! We will be in touch within 1 business day.')">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="you@email.com" required>
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="04XX XXX XXX">
+          </div>
+          <div class="form-group">
+            <label>Enquiry Type</label>
+            <select>
+              <option>General Enquiry</option>
+              <option>New Referral</option>
+              <option>Service Information</option>
+              <option>Careers</option>
+              <option>Feedback</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Support Needs / Message</label>
+            <textarea placeholder="Tell us how we can help..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">Send Message →</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REFERRAL CTA -->
+<section class="referral">
+  <div class="referral-inner fade-up">
+    <h2>Ready to <span class="accent">Begin?</span></h2>
+    <p>Start your journey with Pineula Care Services in just a few simple steps.</p>
+    <div class="referral-steps">
+      <div class="ref-step">
+        <div class="step-num">1</div>
+        <p>Submit your<br>referral form</p>
+      </div>
+      <div class="ref-step">
+        <div class="step-num">2</div>
+        <p>Discuss your goals<br>with our team</p>
+      </div>
+      <div class="ref-step">
+        <div class="step-num">3</div>
+        <p>Co-design your<br>support plan</p>
+      </div>
+      <div class="ref-step">
+        <div class="step-num">4</div>
+        <p>Begin quality<br>NDIS support</p>
+      </div>
+    </div>
+    <a href="#contact" class="btn-primary" style="font-size:1.1rem;padding:18px 44px">Get Started Today →</a>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <h2>Stay Connected</h2>
+  <p>Sign up for the latest news, NDIS tips, and updates from Pineula Care Services.</p>
+  <form class="newsletter-form" onsubmit="event.preventDefault();alert('Subscribed! Thank you.')">
+    <input type="email" placeholder="Enter your email address" required>
+    <button type="submit">Subscribe</button>
+  </form>
+  <div class="social-icons">
+    <a href="#" aria-label="Facebook">f</a>
+    <a href="#" aria-label="Instagram">📷</a>
+    <a href="#" aria-label="LinkedIn">in</a>
+    <a href="#" aria-label="YouTube">▶</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo">
+        <div class="logo-icon">🌺</div>
+        PINEULA
+      </div>
+      <p>Empowering independence with compassionate, person-centred NDIS support in Brisbane and surrounding areas.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a href="#services">Supported Independent Living</a>
+      <a href="#services">Personal Activities</a>
+      <a href="#services">Community Access</a>
+      <a href="#services">Capacity Building</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#about">About Us</a>
+      <a href="#team">Our Team</a>
+      <a href="#careers">Careers</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+      <a href="#">Complaints & Feedback</a>
+      <a href="#">Sitemap</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 Pineula Care Services. All rights reserved.</span>
+    <span>NDIS Provider | Brisbane, QLD</span>
+  </div>
+</footer>
+
+<script>
+// Mobile menu
+function toggleMenu(){
+  document.getElementById('mobileMenu').classList.toggle('active');
+}
+
+// FAQ accordion
+function toggleFaq(el){
+  const wasActive=el.classList.contains('active');
+  document.querySelectorAll('.faq-item').forEach(i=>{
+    i.classList.remove('active');
+    i.querySelector('.faq-a').style.maxHeight=null;
+  });
+  if(!wasActive){
+    el.classList.add('active');
+    const a=el.querySelector('.faq-a');
+    a.style.maxHeight=a.scrollHeight+'px';
+  }
+}
+
+// Scroll animations
+const observer=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.classList.add('visible');
+    }
+  });
+},{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
+
+document.querySelectorAll('.fade-up').forEach(el=>observer.observe(el));
+
+// Nav scroll effect
+window.addEventListener('scroll',()=>{
+  const nav=document.querySelector('nav');
+  if(window.scrollY>50){
+    nav.style.background='linear-gradient(135deg,rgba(233,30,140,0.97),rgba(214,0,110,0.97))';
+    nav.style.backdropFilter='blur(20px)';
+  }else{
+    nav.style.background='linear-gradient(135deg,var(--pink),var(--magenta))';
+    nav.style.backdropFilter='none';
+  }
+});
+</script>
+</body>
+</html>
