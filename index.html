@@ -532,6 +532,8 @@ nav{
 }
 .contact-detail h4{font-size:0.9rem;font-weight:800}
 .contact-detail p{color:var(--gray);font-size:0.88rem}
+.contact-detail a{color:var(--pink);font-weight:700;transition:color 0.3s}
+.contact-detail a:hover{color:var(--pink-dark)}
 .contact-form{
   background:var(--white);border-radius:20px;padding:40px;
   box-shadow:var(--shadow);
@@ -891,7 +893,7 @@ footer{
             <li>Skill-building & independence coaching</li>
             <li>Community engagement & social participation</li>
           </ul>
-          <button class="discover-btn">Learn More →</button>
+          <a href="mailto:sera@pineulacareservices.com?subject=SIL Enquiry" class="discover-btn">Enquire Now →</a>
         </div>
       </div>
       <div class="service-card fade-up d2">
@@ -908,7 +910,7 @@ footer{
             <li>Meal preparation & nutrition support</li>
             <li>Assistance with daily routines</li>
           </ul>
-          <button class="discover-btn">Learn More →</button>
+          <a href="mailto:sera@pineulacareservices.com?subject=Personal Activities Enquiry" class="discover-btn">Enquire Now →</a>
         </div>
       </div>
       <div class="service-card fade-up d3">
@@ -924,7 +926,7 @@ footer{
             <li>Transport assistance</li>
             <li>Goal-focused community engagement</li>
           </ul>
-          <button class="discover-btn">Learn More →</button>
+          <a href="mailto:sera@pineulacareservices.com?subject=Community Access Enquiry" class="discover-btn">Enquire Now →</a>
         </div>
       </div>
       <div class="service-card fade-up d4">
@@ -940,7 +942,7 @@ footer{
             <li>Confidence in community settings</li>
             <li>Personal goal achievement</li>
           </ul>
-          <button class="discover-btn">Learn More →</button>
+          <a href="mailto:sera@pineulacareservices.com?subject=Capacity Building Enquiry" class="discover-btn">Enquire Now →</a>
         </div>
       </div>
     </div>
@@ -1137,7 +1139,7 @@ footer{
           <div class="r-icon">📖</div>
           <h4>What is the NDIS?</h4>
           <p>An easy-to-understand introduction to the National Disability Insurance Scheme and how funding works.</p>
-          <a href="#">Read More →</a>
+          <a href="mailto:sera@pineulacareservices.com?subject=NDIS Information Request">Ask Us →</a>
         </div>
       </div>
       <div class="res-card fade-up d2">
@@ -1146,7 +1148,7 @@ footer{
           <div class="r-icon">🏠</div>
           <h4>SIL Explained</h4>
           <p>Clear breakdown of Supported Independent Living supports and eligibility criteria.</p>
-          <a href="#">Read More →</a>
+          <a href="mailto:sera@pineulacareservices.com?subject=SIL Information Request">Ask Us →</a>
         </div>
       </div>
       <div class="res-card fade-up d3">
@@ -1155,7 +1157,7 @@ footer{
           <div class="r-icon">🌱</div>
           <h4>Personal Activities & Capacity Building</h4>
           <p>What these supports cover and how Pineula Care Services implements them.</p>
-          <a href="#">Read More →</a>
+          <a href="mailto:sera@pineulacareservices.com?subject=Capacity Building Information Request">Ask Us →</a>
         </div>
       </div>
     </div>
@@ -1244,7 +1246,7 @@ footer{
         Competitive Pay
       </div>
     </div>
-    <a href="#contact" class="btn-primary fade-up">Apply Today →</a>
+    <a href="mailto:sera@pineulacareservices.com?subject=Career Application" class="btn-primary fade-up">Apply Today →</a>
   </div>
 </section>
 
@@ -1267,7 +1269,7 @@ footer{
           <div class="cd-icon">📧</div>
           <div>
             <h4>Email</h4>
-            <p>info@pineulacare.com.au</p>
+            <p><a href="mailto:sera@pineulacareservices.com">sera@pineulacareservices.com</a></p>
           </div>
         </div>
         <div class="contact-detail">
@@ -1287,22 +1289,22 @@ footer{
       </div>
       <div class="contact-form fade-up">
         <h3>Send Us a <span style="color:var(--pink)">Message</span></h3>
-        <form onsubmit="event.preventDefault();alert('Thank you! We will be in touch within 1 business day.')">
+        <form action="mailto:sera@pineulacareservices.com" method="POST" enctype="text/plain">
           <div class="form-group">
             <label>Full Name</label>
-            <input type="text" placeholder="Your name" required>
+            <input type="text" name="Name" placeholder="Your name" required>
           </div>
           <div class="form-group">
             <label>Email Address</label>
-            <input type="email" placeholder="you@email.com" required>
+            <input type="email" name="Email" placeholder="you@email.com" required>
           </div>
           <div class="form-group">
             <label>Phone Number</label>
-            <input type="tel" placeholder="04XX XXX XXX">
+            <input type="tel" name="Phone" placeholder="04XX XXX XXX">
           </div>
           <div class="form-group">
             <label>Enquiry Type</label>
-            <select>
+            <select name="Enquiry Type">
               <option>General Enquiry</option>
               <option>New Referral</option>
               <option>Service Information</option>
@@ -1312,7 +1314,7 @@ footer{
           </div>
           <div class="form-group">
             <label>Support Needs / Message</label>
-            <textarea placeholder="Tell us how we can help..."></textarea>
+            <textarea name="Message" placeholder="Tell us how we can help..."></textarea>
           </div>
           <button type="submit" class="form-submit">Send Message →</button>
         </form>
@@ -1352,8 +1354,8 @@ footer{
 <section class="newsletter">
   <h2>Stay Connected</h2>
   <p>Sign up for the latest news, NDIS tips, and updates from Pineula Care Services.</p>
-  <form class="newsletter-form" onsubmit="event.preventDefault();alert('Subscribed! Thank you.')">
-    <input type="email" placeholder="Enter your email address" required>
+  <form class="newsletter-form" action="mailto:sera@pineulacareservices.com" method="POST" enctype="text/plain">
+    <input type="email" name="Newsletter Subscriber" placeholder="Enter your email address" required>
     <button type="submit">Subscribe</button>
   </form>
   <div class="social-icons">
@@ -1389,11 +1391,11 @@ footer{
       <a href="#contact">Contact</a>
     </div>
     <div class="footer-col">
-      <h4>Legal</h4>
+      <h4>Contact Us</h4>
+      <a href="mailto:sera@pineulacareservices.com">sera@pineulacareservices.com</a>
+      <a href="#contact">Send a Message</a>
       <a href="#">Privacy Policy</a>
       <a href="#">Terms & Conditions</a>
-      <a href="#">Complaints & Feedback</a>
-      <a href="#">Sitemap</a>
     </div>
   </div>
   <div class="footer-bottom">
